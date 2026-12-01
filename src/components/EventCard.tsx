@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { HiOutlineCalendar, HiOutlineClock, HiOutlineLocationMarker, HiOutlineArrowRight } from "react-icons/hi";
 import type { EventItem } from "../types";
-import jerseyFlyer from "../assets/images/jersey-hero.avif";
+import carnivalFlyer from "../assets/images/carnival-hero.avif";
 interface EventCardProps {
   event: EventItem;
   index?: number;
@@ -21,12 +21,12 @@ const EventCard = ({ event, index = 0 }: EventCardProps) => {
       <div className="relative h-56 w-full shrink-0 overflow-hidden sm:h-auto sm:w-64">
 
         <img
-          src={event.flyer || jerseyFlyer}
+          src={event.flyer || carnivalFlyer}
           alt={`${event.title} flyer`}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
           onError={(e) => {
-            e.currentTarget.src = jerseyFlyer;
+            e.currentTarget.src = carnivalFlyer;
           }}
         />
 

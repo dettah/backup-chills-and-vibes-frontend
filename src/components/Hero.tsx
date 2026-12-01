@@ -4,7 +4,7 @@ import {
   useTransform,
 } from "framer-motion";
 
-import jerseyFlyer from "../assets/images/carnival-hero.avif"
+import carnivalFlyer from "../assets/images/carnival-hero.avif"
 
 import {
   useRef,
@@ -129,14 +129,14 @@ const Hero = () => {
         <img
           src={
             featuredEvent.flyer ||
-            jerseyFlyer
+            carnivalFlyer
           }
           alt={
             featuredEvent.title
           }
           className="h-full w-full object-cover object-top"
           onError={(event) => {
-            event.currentTarget.src = jerseyFlyer;
+            event.currentTarget.src = carnivalFlyer;
           }}
         />
 

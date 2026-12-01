@@ -1,7 +1,7 @@
 import { ticketApi } from "../services/api";
 import type { EventItem } from "../types";
 
-import jerseyFlyer from "../assets/images/jersey-hero.avif";
+import carnivalFlyer from "../assets/images/carnival-hero.avif";
 
 /*
  * ============================================================
@@ -27,7 +27,7 @@ const fallbackEvents: EventItem[] = [
       "Rep your favourite jersey and dance the night away — music, fashion and pure energy.",
     description:
       "Get ready for an unforgettable night of music, fashion, energy and good vibes.",
-    flyer: jerseyFlyer,
+    flyer: carnivalFlyer,
     priceFrom: "₦4,000",
     ticketsAvailable: true,
     is_featured: true,
