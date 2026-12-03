@@ -4,7 +4,7 @@ import {
   useTransform,
 } from "framer-motion";
 
-import jerseyFlyer from "../assets/images/Carnival-hero.avif"
+import jerseyFlyer from "../assets/images/jersey-hero.avif"
 
 
 import {
